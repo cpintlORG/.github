@@ -1,0 +1,83 @@
+name: Change request
+description: Ask for a change to a document, a rule or a file
+title: "[change]: "
+labels: ["change-request"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Use this form for anything that is not a new term and not a data contract.
+
+        **Please do not include personal or patient information.**
+  - type: checkboxes
+    id: searched
+    attributes:
+      label: Before you start
+      options:
+        - label: I searched the existing issues and did not find this request
+          required: true
+  - type: dropdown
+    id: kind
+    attributes:
+      label: What kind of change is it?
+      options:
+        - A document or a file
+        - A rule or a standard
+        - Names of files or folders
+        - A web address or a link
+        - Something else
+      default: 0
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: What should change?
+      description: Say which file or rule you mean, and what is wrong or missing.
+      placeholder: |
+        In file ... the text says ...
+        It should say ...
+    validations:
+      required: true
+  - type: textarea
+    id: why
+    attributes:
+      label: Why is the change needed?
+      description: What problem does it solve, and for whom?
+    validations:
+      required: true
+  - type: input
+    id: where
+    attributes:
+      label: Where is it?
+      description: Paste the web address, or the path of the file.
+      placeholder: https://github.com/cpintlORG/... or docs/example.md
+    validations:
+      required: false
+  - type: dropdown
+    id: reach
+    attributes:
+      label: Who would notice this change?
+      options:
+        - Only me
+        - One team
+        - The whole organization
+        - People who read our pages outside GitHub
+        - I am not sure
+      default: 0
+    validations:
+      required: false
+  - type: checkboxes
+    id: safety
+    attributes:
+      label: Safety check
+      options:
+        - label: I did not rename or delete a file that already has a public web address
+          required: true
+        - label: This request contains no personal data and no patient data
+          required: true
+  - type: markdown
+    attributes:
+      value: |
+        A maintainer reviews every request. You can follow the progress in the issue.
+        Read [CONTRIBUTING.md](https://github.com/cpintlORG/.github/blob/main/CONTRIBUTING.md) to see what happens next.

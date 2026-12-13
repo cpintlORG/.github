@@ -1,0 +1,97 @@
+name: Bug report
+description: Report a mistake, a broken link, or a check that fails
+title: "[bug]: "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for taking the time to report a problem.
+
+        **Please do not include personal or patient information, passwords or keys.**
+        Describe where to look instead of pasting the content itself.
+
+        Not a mistake? Use the **Change request** form instead.
+  - type: checkboxes
+    id: searched
+    attributes:
+      label: Before you start
+      description: Please search first, so we do not get the same report twice.
+      options:
+        - label: I searched the existing issues and did not find this problem
+          required: true
+  - type: dropdown
+    id: kind
+    attributes:
+      label: What kind of problem is it?
+      description: Pick the option that fits best.
+      options:
+        - Wrong or missing text in a file
+        - A link that does not open
+        - A check or automatic test that fails
+        - Something looks wrong on a page
+        - Something else
+      default: 0
+    validations:
+      required: true
+  - type: textarea
+    id: what-happened
+    attributes:
+      label: What is wrong?
+      description: Describe what you saw, and what you expected instead.
+      placeholder: |
+        I saw this ...
+        I expected this ...
+    validations:
+      required: true
+  - type: input
+    id: where
+    attributes:
+      label: Where did you see it?
+      description: Paste the web address, or the path of the file.
+      placeholder: https://github.com/cpintlORG/... or docs/example.md
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: What did you click or do before you saw it?
+      description: Only if you were using a page or a check. Number the steps.
+      placeholder: |
+        1. I opened ...
+        2. I clicked ...
+        3. I saw ...
+    validations:
+      required: false
+  - type: dropdown
+    id: reach
+    attributes:
+      label: How many people or repositories does this affect?
+      options:
+        - Only one place
+        - More than one repository
+        - The whole organization
+        - I am not sure
+      default: 0
+    validations:
+      required: false
+  - type: upload
+    id: screenshot
+    attributes:
+      label: Screenshot or file
+      description: A picture often explains the problem faster. Remove any private data first.
+    validations:
+      required: false
+  - type: checkboxes
+    id: safety
+    attributes:
+      label: Safety check
+      description: This keeps everyone protected.
+      options:
+        - label: This report contains no personal data, no patient data, no passwords and no keys
+          required: true
+  - type: markdown
+    attributes:
+      value: |
+        A maintainer reads every report. You can follow the progress in the issue.
+        Need help instead of reporting? See [SUPPORT.md](https://github.com/cpintlORG/.github/blob/main/SUPPORT.md).

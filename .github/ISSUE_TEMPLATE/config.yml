@@ -1,0 +1,11 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Ask a general question
+    url: https://github.com/cpintlORG/.github/blob/main/SUPPORT.md
+    about: How to get help, and which form fits your request
+  - name: Report a security problem
+    url: https://github.com/cpintlORG/.github/blob/main/SECURITY.md
+    about: Please do not use a public issue for security problems
+  - name: Edit a file in the browser
+    url: https://github.com/cpintlORG/.github/blob/main/CONTRIBUTING.md
+    about: Step-by-step guide for people who do not write code

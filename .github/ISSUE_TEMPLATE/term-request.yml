@@ -1,0 +1,77 @@
+name: Term request
+description: Ask for a new term, or for a change to the definition of a term
+title: "[term]: "
+labels: ["term-request"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Terms live in the vocabulary. Use this form to add one or to improve a definition.
+
+        **Please do not include personal or patient information.**
+  - type: dropdown
+    id: request
+    attributes:
+      label: What would you like to do?
+      options:
+        - Add a new term
+        - Change the definition of a term
+        - Retire a term we no longer use
+        - Merge two terms into one
+      default: 0
+    validations:
+      required: true
+  - type: input
+    id: term
+    attributes:
+      label: The term
+      description: Write it the way it should appear in the vocabulary.
+      placeholder: "for example: health post"
+    validations:
+      required: true
+  - type: textarea
+    id: definition
+    attributes:
+      label: Suggested definition, in plain language
+      description: One or two short sentences that a non-specialist can understand.
+      placeholder: |
+        A health post is ...
+    validations:
+      required: true
+  - type: dropdown
+    id: domain
+    attributes:
+      label: Business area
+      description: Pick every area this term belongs to.
+      multiple: true
+      options:
+        - Health
+        - Nutrition
+        - Water, sanitation and hygiene
+        - Protection
+        - Monitoring, evaluation and learning
+        - Supply chain
+        - Finance and administration
+        - Other
+    validations:
+      required: false
+  - type: textarea
+    id: source
+    attributes:
+      label: Where does this term come from?
+      description: A document, a standard, or field experience. A web address is enough.
+      placeholder: https://... or the name of a document
+    validations:
+      required: false
+  - type: checkboxes
+    id: safety
+    attributes:
+      label: Safety check
+      options:
+        - label: This request contains no personal data and no patient data
+          required: true
+  - type: markdown
+    attributes:
+      value: |
+        A maintainer reviews every term. You can follow the progress in the issue.
+        Questions? See [SUPPORT.md](https://github.com/cpintlORG/.github/blob/main/SUPPORT.md).

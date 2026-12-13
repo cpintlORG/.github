@@ -1,0 +1,71 @@
+name: Contract change
+description: Propose a change to how systems exchange data (a schema or an API description)
+title: "[contract]: "
+labels: ["contract-change"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Use this form when a schema, a file format or an API description has to change.
+
+        A change that **removes or renames** something is a breaking change and needs a decision record.
+  - type: dropdown
+    id: kind
+    attributes:
+      label: What kind of contract is it?
+      options:
+        - A schema
+        - An API description
+        - A file format
+        - A data exchange agreement
+        - I am not sure
+      default: 0
+    validations:
+      required: true
+  - type: input
+    id: contract
+    attributes:
+      label: Which schema or contract?
+      description: Paste the web address, or the path of the file.
+      placeholder: https://github.com/cpintlORG/... or contracts/example.json
+    validations:
+      required: true
+  - type: textarea
+    id: change
+    attributes:
+      label: What should change?
+      description: Which field, endpoint or rule changes, and to what?
+    validations:
+      required: true
+  - type: dropdown
+    id: breaking
+    attributes:
+      label: Does this remove or rename anything that exists today?
+      options:
+        - "No, it only adds something"
+        - "Yes, it removes or renames something"
+        - "I am not sure"
+      default: 0
+    validations:
+      required: true
+  - type: textarea
+    id: who
+    attributes:
+      label: Who or what uses this today?
+      description: A repository, a team, a system, or "nobody yet".
+    validations:
+      required: false
+  - type: checkboxes
+    id: safety
+    attributes:
+      label: Before you submit
+      options:
+        - label: I understand that removing or renaming something needs a decision record in `docs/decisions/`
+          required: true
+        - label: This request contains no personal data, no patient data, no passwords and no keys
+          required: true
+  - type: markdown
+    attributes:
+      value: |
+        Breaking changes are discussed with a maintainer before anything is merged.
+        Read [CONTRIBUTING.md](https://github.com/cpintlORG/.github/blob/main/CONTRIBUTING.md) for the process.
