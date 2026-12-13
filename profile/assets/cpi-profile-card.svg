@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="200" viewBox="0 0 600 200" role="img" aria-labelledby="card-title card-desc">
+  <title id="card-title">cpintlORG — Unofficial GitHub Organization of Community Partners International (CPI)</title>
+  <desc id="card-desc">A Maintainer-lead GitHub Organization profile card for the unofficial cpintlORG GitHub organization. Not CPI official organization and not affiliated with Community Partners International.</desc>
+  <rect width="600" height="200" rx="16" fill="#FFFFFF" stroke="#D0C4C5" stroke-width="2"/>
+  <rect x="0" y="0" width="14" height="200" rx="7" fill="#D91E4D"/>
+  <g font-family="Arial, Helvetica, sans-serif">
+    <text x="44" y="64" font-size="24" font-weight="bold" fill="#41273B">cpintlORG</text>
+    <text x="44" y="98" font-size="15" fill="#D91E4D" font-weight="bold">Unofficial GitHub Organization of Community Partners International (CPI)</text>
+    <text x="44" y="136" font-size="13" fill="#2D2926">Maintained by Mohammad Ariful ISLAM</text>
+    <text x="44" y="164" font-size="13" fill="#6B6568">github.com/cpintlORG · Not affiliated with CPI</text>
+  </g>
+  <rect x="512" y="140" width="48" height="8" rx="4" fill="#D91E4D"/>
+</svg>
